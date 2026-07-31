@@ -1,0 +1,4885 @@
+metadata:
+  version: v0.1
+  binding_rule: 深度参数绑定 scan_station_id + camera_id + slot_id
+  notes: 所有数值字段均需现场标定。
+slots:
+  H1_F_R1_S01:
+    shelf_id: H1
+    side: FRONT
+    row: 1
+    slot_order: 1
+    expected_sku: SKU_001
+    candidate_group: H1_FRONT_R1
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4页
+  H1_F_R1_S02:
+    shelf_id: H1
+    side: FRONT
+    row: 1
+    slot_order: 2
+    expected_sku: SKU_002
+    candidate_group: H1_FRONT_R1
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4页
+  H1_F_R1_S03:
+    shelf_id: H1
+    side: FRONT
+    row: 1
+    slot_order: 3
+    expected_sku: SKU_003
+    candidate_group: H1_FRONT_R1
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4页
+  H1_F_R1_S04:
+    shelf_id: H1
+    side: FRONT
+    row: 1
+    slot_order: 4
+    expected_sku: SKU_004
+    candidate_group: H1_FRONT_R1
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4页
+  H1_F_R1_S05:
+    shelf_id: H1
+    side: FRONT
+    row: 1
+    slot_order: 5
+    expected_sku: SKU_005
+    candidate_group: H1_FRONT_R1
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4页
+  H1_F_R1_S06:
+    shelf_id: H1
+    side: FRONT
+    row: 1
+    slot_order: 6
+    expected_sku: SKU_006
+    candidate_group: H1_FRONT_R1
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4页
+  H1_F_R1_S07:
+    shelf_id: H1
+    side: FRONT
+    row: 1
+    slot_order: 7
+    expected_sku: SKU_007
+    candidate_group: H1_FRONT_R1
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4页
+  H1_F_R2_S01:
+    shelf_id: H1
+    side: FRONT
+    row: 2
+    slot_order: 1
+    expected_sku: SKU_008
+    candidate_group: H1_FRONT_R2
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4–5页
+  H1_F_R2_S02:
+    shelf_id: H1
+    side: FRONT
+    row: 2
+    slot_order: 2
+    expected_sku: SKU_009
+    candidate_group: H1_FRONT_R2
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4–5页
+  H1_F_R2_S03:
+    shelf_id: H1
+    side: FRONT
+    row: 2
+    slot_order: 3
+    expected_sku: SKU_010
+    candidate_group: H1_FRONT_R2
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4–5页
+  H1_F_R2_S04:
+    shelf_id: H1
+    side: FRONT
+    row: 2
+    slot_order: 4
+    expected_sku: SKU_011
+    candidate_group: H1_FRONT_R2
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4–5页
+  H1_F_R2_S05:
+    shelf_id: H1
+    side: FRONT
+    row: 2
+    slot_order: 5
+    expected_sku: SKU_012
+    candidate_group: H1_FRONT_R2
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4–5页
+  H1_F_R2_S06:
+    shelf_id: H1
+    side: FRONT
+    row: 2
+    slot_order: 6
+    expected_sku: SKU_013
+    candidate_group: H1_FRONT_R2
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4–5页
+  H1_F_R2_S07:
+    shelf_id: H1
+    side: FRONT
+    row: 2
+    slot_order: 7
+    expected_sku: SKU_014
+    candidate_group: H1_FRONT_R2
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4–5页
+  H1_F_R2_S08:
+    shelf_id: H1
+    side: FRONT
+    row: 2
+    slot_order: 8
+    expected_sku: SKU_015
+    candidate_group: H1_FRONT_R2
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4–5页
+  H1_F_R2_S09:
+    shelf_id: H1
+    side: FRONT
+    row: 2
+    slot_order: 9
+    expected_sku: SKU_016
+    candidate_group: H1_FRONT_R2
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4–5页
+  H1_F_R2_S10:
+    shelf_id: H1
+    side: FRONT
+    row: 2
+    slot_order: 10
+    expected_sku: SKU_017
+    candidate_group: H1_FRONT_R2
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4–5页
+  H1_F_R2_S11:
+    shelf_id: H1
+    side: FRONT
+    row: 2
+    slot_order: 11
+    expected_sku: SKU_018
+    candidate_group: H1_FRONT_R2
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4–5页
+  H1_F_R2_S12:
+    shelf_id: H1
+    side: FRONT
+    row: 2
+    slot_order: 12
+    expected_sku: SKU_019
+    candidate_group: H1_FRONT_R2
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4–5页
+  H1_F_R2_S13:
+    shelf_id: H1
+    side: FRONT
+    row: 2
+    slot_order: 13
+    expected_sku: SKU_020
+    candidate_group: H1_FRONT_R2
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第4–5页
+  H1_F_R3_S01:
+    shelf_id: H1
+    side: FRONT
+    row: 3
+    slot_order: 1
+    expected_sku: SKU_021
+    candidate_group: H1_FRONT_R3
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第6页
+  H1_F_R3_S02:
+    shelf_id: H1
+    side: FRONT
+    row: 3
+    slot_order: 2
+    expected_sku: SKU_022
+    candidate_group: H1_FRONT_R3
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第6页
+  H1_F_R3_S03:
+    shelf_id: H1
+    side: FRONT
+    row: 3
+    slot_order: 3
+    expected_sku: SKU_023
+    candidate_group: H1_FRONT_R3
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第6页
+  H1_F_R3_S04:
+    shelf_id: H1
+    side: FRONT
+    row: 3
+    slot_order: 4
+    expected_sku: SKU_024
+    candidate_group: H1_FRONT_R3
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第6页
+  H1_F_R3_S05:
+    shelf_id: H1
+    side: FRONT
+    row: 3
+    slot_order: 5
+    expected_sku: SKU_025
+    candidate_group: H1_FRONT_R3
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第6页
+  H1_F_R3_S06:
+    shelf_id: H1
+    side: FRONT
+    row: 3
+    slot_order: 6
+    expected_sku: SKU_026
+    candidate_group: H1_FRONT_R3
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第6页
+  H1_F_R3_S07:
+    shelf_id: H1
+    side: FRONT
+    row: 3
+    slot_order: 7
+    expected_sku: SKU_027
+    candidate_group: H1_FRONT_R3
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第6页
+  H1_F_R4_S01:
+    shelf_id: H1
+    side: FRONT
+    row: 4
+    slot_order: 1
+    expected_sku: SKU_028
+    candidate_group: H1_FRONT_R4
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第6页
+  H1_F_R4_S02:
+    shelf_id: H1
+    side: FRONT
+    row: 4
+    slot_order: 2
+    expected_sku: SKU_029
+    candidate_group: H1_FRONT_R4
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第6页
+  H1_F_R4_S03:
+    shelf_id: H1
+    side: FRONT
+    row: 4
+    slot_order: 3
+    expected_sku: SKU_030
+    candidate_group: H1_FRONT_R4
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第6页
+  H1_F_R4_S04:
+    shelf_id: H1
+    side: FRONT
+    row: 4
+    slot_order: 4
+    expected_sku: SKU_031
+    candidate_group: H1_FRONT_R4
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第6页
+  H1_F_R4_S05:
+    shelf_id: H1
+    side: FRONT
+    row: 4
+    slot_order: 5
+    expected_sku: SKU_032
+    candidate_group: H1_FRONT_R4
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第6页
+  H1_F_R5_S01:
+    shelf_id: H1
+    side: FRONT
+    row: 5
+    slot_order: 1
+    expected_sku: SKU_033
+    candidate_group: H1_FRONT_R5
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第6–7页
+  H1_F_R5_S02:
+    shelf_id: H1
+    side: FRONT
+    row: 5
+    slot_order: 2
+    expected_sku: SKU_034
+    candidate_group: H1_FRONT_R5
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第6–7页
+  H1_F_R5_S03:
+    shelf_id: H1
+    side: FRONT
+    row: 5
+    slot_order: 3
+    expected_sku: SKU_035
+    candidate_group: H1_FRONT_R5
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第6–7页
+  H1_F_R5_S04:
+    shelf_id: H1
+    side: FRONT
+    row: 5
+    slot_order: 4
+    expected_sku: SKU_031
+    candidate_group: H1_FRONT_R5
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第6–7页
+  H1_F_R5_S05:
+    shelf_id: H1
+    side: FRONT
+    row: 5
+    slot_order: 5
+    expected_sku: SKU_032
+    candidate_group: H1_FRONT_R5
+    scan_station_id: H1_FRONT_SCAN
+    operate_station_id: H1_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第6–7页
+  H1_R_R1_S01:
+    shelf_id: H1
+    side: REAR
+    row: 1
+    slot_order: 1
+    expected_sku: SKU_036
+    candidate_group: H1_REAR_R1
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8页
+  H1_R_R1_S02:
+    shelf_id: H1
+    side: REAR
+    row: 1
+    slot_order: 2
+    expected_sku: SKU_037
+    candidate_group: H1_REAR_R1
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8页
+  H1_R_R1_S03:
+    shelf_id: H1
+    side: REAR
+    row: 1
+    slot_order: 3
+    expected_sku: SKU_038
+    candidate_group: H1_REAR_R1
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8页
+  H1_R_R1_S04:
+    shelf_id: H1
+    side: REAR
+    row: 1
+    slot_order: 4
+    expected_sku: SKU_039
+    candidate_group: H1_REAR_R1
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8页
+  H1_R_R1_S05:
+    shelf_id: H1
+    side: REAR
+    row: 1
+    slot_order: 5
+    expected_sku: SKU_040
+    candidate_group: H1_REAR_R1
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8页
+  H1_R_R1_S06:
+    shelf_id: H1
+    side: REAR
+    row: 1
+    slot_order: 6
+    expected_sku: SKU_041
+    candidate_group: H1_REAR_R1
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8页
+  H1_R_R1_S07:
+    shelf_id: H1
+    side: REAR
+    row: 1
+    slot_order: 7
+    expected_sku: SKU_042
+    candidate_group: H1_REAR_R1
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8页
+  H1_R_R2_S01:
+    shelf_id: H1
+    side: REAR
+    row: 2
+    slot_order: 1
+    expected_sku: SKU_043
+    candidate_group: H1_REAR_R2
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8页
+  H1_R_R2_S02:
+    shelf_id: H1
+    side: REAR
+    row: 2
+    slot_order: 2
+    expected_sku: SKU_044
+    candidate_group: H1_REAR_R2
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8页
+  H1_R_R2_S03:
+    shelf_id: H1
+    side: REAR
+    row: 2
+    slot_order: 3
+    expected_sku: SKU_045
+    candidate_group: H1_REAR_R2
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8页
+  H1_R_R2_S04:
+    shelf_id: H1
+    side: REAR
+    row: 2
+    slot_order: 4
+    expected_sku: SKU_046
+    candidate_group: H1_REAR_R2
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8页
+  H1_R_R2_S05:
+    shelf_id: H1
+    side: REAR
+    row: 2
+    slot_order: 5
+    expected_sku: SKU_047
+    candidate_group: H1_REAR_R2
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8页
+  H1_R_R2_S06:
+    shelf_id: H1
+    side: REAR
+    row: 2
+    slot_order: 6
+    expected_sku: SKU_048
+    candidate_group: H1_REAR_R2
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8页
+  H1_R_R2_S07:
+    shelf_id: H1
+    side: REAR
+    row: 2
+    slot_order: 7
+    expected_sku: SKU_049
+    candidate_group: H1_REAR_R2
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8页
+  H1_R_R3_S01:
+    shelf_id: H1
+    side: REAR
+    row: 3
+    slot_order: 1
+    expected_sku: SKU_050
+    candidate_group: H1_REAR_R3
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8–9页
+  H1_R_R3_S02:
+    shelf_id: H1
+    side: REAR
+    row: 3
+    slot_order: 2
+    expected_sku: SKU_045
+    candidate_group: H1_REAR_R3
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8–9页
+  H1_R_R3_S03:
+    shelf_id: H1
+    side: REAR
+    row: 3
+    slot_order: 3
+    expected_sku: SKU_051
+    candidate_group: H1_REAR_R3
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8–9页
+  H1_R_R3_S04:
+    shelf_id: H1
+    side: REAR
+    row: 3
+    slot_order: 4
+    expected_sku: SKU_052
+    candidate_group: H1_REAR_R3
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8–9页
+  H1_R_R3_S05:
+    shelf_id: H1
+    side: REAR
+    row: 3
+    slot_order: 5
+    expected_sku: SKU_053
+    candidate_group: H1_REAR_R3
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8–9页
+  H1_R_R3_S06:
+    shelf_id: H1
+    side: REAR
+    row: 3
+    slot_order: 6
+    expected_sku: SKU_054
+    candidate_group: H1_REAR_R3
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第8–9页
+  H1_R_R4_S01:
+    shelf_id: H1
+    side: REAR
+    row: 4
+    slot_order: 1
+    expected_sku: SKU_055
+    candidate_group: H1_REAR_R4
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第10页
+  H1_R_R4_S02:
+    shelf_id: H1
+    side: REAR
+    row: 4
+    slot_order: 2
+    expected_sku: SKU_056
+    candidate_group: H1_REAR_R4
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第10页
+  H1_R_R4_S03:
+    shelf_id: H1
+    side: REAR
+    row: 4
+    slot_order: 3
+    expected_sku: SKU_057
+    candidate_group: H1_REAR_R4
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第10页
+  H1_R_R4_S04:
+    shelf_id: H1
+    side: REAR
+    row: 4
+    slot_order: 4
+    expected_sku: SKU_058
+    candidate_group: H1_REAR_R4
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第10页
+  H1_R_R4_S05:
+    shelf_id: H1
+    side: REAR
+    row: 4
+    slot_order: 5
+    expected_sku: SKU_059
+    candidate_group: H1_REAR_R4
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第10页
+  H1_R_R4_S06:
+    shelf_id: H1
+    side: REAR
+    row: 4
+    slot_order: 6
+    expected_sku: SKU_060
+    candidate_group: H1_REAR_R4
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第10页
+  H1_R_R5_S01:
+    shelf_id: H1
+    side: REAR
+    row: 5
+    slot_order: 1
+    expected_sku: SKU_061
+    candidate_group: H1_REAR_R5
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第10页
+  H1_R_R5_S02:
+    shelf_id: H1
+    side: REAR
+    row: 5
+    slot_order: 2
+    expected_sku: SKU_062
+    candidate_group: H1_REAR_R5
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第10页
+  H1_R_R5_S03:
+    shelf_id: H1
+    side: REAR
+    row: 5
+    slot_order: 3
+    expected_sku: SKU_063
+    candidate_group: H1_REAR_R5
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第10页
+  H1_R_R5_S04:
+    shelf_id: H1
+    side: REAR
+    row: 5
+    slot_order: 4
+    expected_sku: SKU_064
+    candidate_group: H1_REAR_R5
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第10页
+  H1_R_R5_S05:
+    shelf_id: H1
+    side: REAR
+    row: 5
+    slot_order: 5
+    expected_sku: SKU_065
+    candidate_group: H1_REAR_R5
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第10页
+  H1_R_R5_S06:
+    shelf_id: H1
+    side: REAR
+    row: 5
+    slot_order: 6
+    expected_sku: SKU_066
+    candidate_group: H1_REAR_R5
+    scan_station_id: H1_REAR_SCAN
+    operate_station_id: H1_REAR_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第10页
+  H2_F_R1_S01:
+    shelf_id: H2
+    side: FRONT
+    row: 1
+    slot_order: 1
+    expected_sku: SKU_067
+    candidate_group: H2_FRONT_R1
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第11页
+  H2_F_R1_S02:
+    shelf_id: H2
+    side: FRONT
+    row: 1
+    slot_order: 2
+    expected_sku: SKU_068
+    candidate_group: H2_FRONT_R1
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第11页
+  H2_F_R1_S03:
+    shelf_id: H2
+    side: FRONT
+    row: 1
+    slot_order: 3
+    expected_sku: SKU_069
+    candidate_group: H2_FRONT_R1
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第11页
+  H2_F_R1_S04:
+    shelf_id: H2
+    side: FRONT
+    row: 1
+    slot_order: 4
+    expected_sku: SKU_070
+    candidate_group: H2_FRONT_R1
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第11页
+  H2_F_R1_S05:
+    shelf_id: H2
+    side: FRONT
+    row: 1
+    slot_order: 5
+    expected_sku: SKU_071
+    candidate_group: H2_FRONT_R1
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第11页
+  H2_F_R1_S06:
+    shelf_id: H2
+    side: FRONT
+    row: 1
+    slot_order: 6
+    expected_sku: SKU_072
+    candidate_group: H2_FRONT_R1
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第11页
+  H2_F_R2_S01:
+    shelf_id: H2
+    side: FRONT
+    row: 2
+    slot_order: 1
+    expected_sku: SKU_073
+    candidate_group: H2_FRONT_R2
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第11页
+  H2_F_R2_S02:
+    shelf_id: H2
+    side: FRONT
+    row: 2
+    slot_order: 2
+    expected_sku: SKU_074
+    candidate_group: H2_FRONT_R2
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第11页
+  H2_F_R2_S03:
+    shelf_id: H2
+    side: FRONT
+    row: 2
+    slot_order: 3
+    expected_sku: SKU_075
+    candidate_group: H2_FRONT_R2
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第11页
+  H2_F_R2_S04:
+    shelf_id: H2
+    side: FRONT
+    row: 2
+    slot_order: 4
+    expected_sku: SKU_076
+    candidate_group: H2_FRONT_R2
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第11页
+  H2_F_R2_S05:
+    shelf_id: H2
+    side: FRONT
+    row: 2
+    slot_order: 5
+    expected_sku: SKU_077
+    candidate_group: H2_FRONT_R2
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第11页
+  H2_F_R3_S01:
+    shelf_id: H2
+    side: FRONT
+    row: 3
+    slot_order: 1
+    expected_sku: SKU_078
+    candidate_group: H2_FRONT_R3
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第11–12页
+  H2_F_R3_S02:
+    shelf_id: H2
+    side: FRONT
+    row: 3
+    slot_order: 2
+    expected_sku: SKU_079
+    candidate_group: H2_FRONT_R3
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第11–12页
+  H2_F_R3_S03:
+    shelf_id: H2
+    side: FRONT
+    row: 3
+    slot_order: 3
+    expected_sku: SKU_080
+    candidate_group: H2_FRONT_R3
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第11–12页
+  H2_F_R3_S04:
+    shelf_id: H2
+    side: FRONT
+    row: 3
+    slot_order: 4
+    expected_sku: SKU_081
+    candidate_group: H2_FRONT_R3
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第11–12页
+  H2_F_R3_S05:
+    shelf_id: H2
+    side: FRONT
+    row: 3
+    slot_order: 5
+    expected_sku: SKU_082
+    candidate_group: H2_FRONT_R3
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第11–12页
+  H2_F_R3_S06:
+    shelf_id: H2
+    side: FRONT
+    row: 3
+    slot_order: 6
+    expected_sku: SKU_083
+    candidate_group: H2_FRONT_R3
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第11–12页
+  H2_F_R4_S01:
+    shelf_id: H2
+    side: FRONT
+    row: 4
+    slot_order: 1
+    expected_sku: SKU_084
+    candidate_group: H2_FRONT_R4
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第13页
+  H2_F_R4_S02:
+    shelf_id: H2
+    side: FRONT
+    row: 4
+    slot_order: 2
+    expected_sku: SKU_085
+    candidate_group: H2_FRONT_R4
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第13页
+  H2_F_R4_S03:
+    shelf_id: H2
+    side: FRONT
+    row: 4
+    slot_order: 3
+    expected_sku: SKU_086
+    candidate_group: H2_FRONT_R4
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第13页
+  H2_F_R4_S04:
+    shelf_id: H2
+    side: FRONT
+    row: 4
+    slot_order: 4
+    expected_sku: SKU_087
+    candidate_group: H2_FRONT_R4
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第13页
+  H2_F_R4_S05:
+    shelf_id: H2
+    side: FRONT
+    row: 4
+    slot_order: 5
+    expected_sku: SKU_088
+    candidate_group: H2_FRONT_R4
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第13页
+  H2_F_R4_S06:
+    shelf_id: H2
+    side: FRONT
+    row: 4
+    slot_order: 6
+    expected_sku: SKU_079
+    candidate_group: H2_FRONT_R4
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第13页
+  H2_F_R4_S07:
+    shelf_id: H2
+    side: FRONT
+    row: 4
+    slot_order: 7
+    expected_sku: SKU_089
+    candidate_group: H2_FRONT_R4
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第13页
+  H2_F_R4_S08:
+    shelf_id: H2
+    side: FRONT
+    row: 4
+    slot_order: 8
+    expected_sku: SKU_083
+    candidate_group: H2_FRONT_R4
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第13页
+  H2_F_R5_S01:
+    shelf_id: H2
+    side: FRONT
+    row: 5
+    slot_order: 1
+    expected_sku: SKU_084
+    candidate_group: H2_FRONT_R5
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第13页
+  H2_F_R5_S02:
+    shelf_id: H2
+    side: FRONT
+    row: 5
+    slot_order: 2
+    expected_sku: SKU_085
+    candidate_group: H2_FRONT_R5
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第13页
+  H2_F_R5_S03:
+    shelf_id: H2
+    side: FRONT
+    row: 5
+    slot_order: 3
+    expected_sku: SKU_086
+    candidate_group: H2_FRONT_R5
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第13页
+  H2_F_R5_S04:
+    shelf_id: H2
+    side: FRONT
+    row: 5
+    slot_order: 4
+    expected_sku: SKU_087
+    candidate_group: H2_FRONT_R5
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第13页
+  H2_F_R5_S05:
+    shelf_id: H2
+    side: FRONT
+    row: 5
+    slot_order: 5
+    expected_sku: SKU_080
+    candidate_group: H2_FRONT_R5
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第13页
+  H2_F_R5_S06:
+    shelf_id: H2
+    side: FRONT
+    row: 5
+    slot_order: 6
+    expected_sku: SKU_089
+    candidate_group: H2_FRONT_R5
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第13页
+  H2_F_R5_S07:
+    shelf_id: H2
+    side: FRONT
+    row: 5
+    slot_order: 7
+    expected_sku: SKU_083
+    candidate_group: H2_FRONT_R5
+    scan_station_id: H2_FRONT_SCAN
+    operate_station_id: H2_FRONT_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第13页
+  H2_R_R1_S01:
+    shelf_id: H2
+    side: REAR
+    row: 1
+    slot_order: 1
+    expected_sku: SKU_090
+    candidate_group: H2_REAR_R1
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第14页
+  H2_R_R1_S02:
+    shelf_id: H2
+    side: REAR
+    row: 1
+    slot_order: 2
+    expected_sku: SKU_091
+    candidate_group: H2_REAR_R1
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第14页
+  H2_R_R1_S03:
+    shelf_id: H2
+    side: REAR
+    row: 1
+    slot_order: 3
+    expected_sku: SKU_092
+    candidate_group: H2_REAR_R1
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第14页
+  H2_R_R1_S04:
+    shelf_id: H2
+    side: REAR
+    row: 1
+    slot_order: 4
+    expected_sku: SKU_093
+    candidate_group: H2_REAR_R1
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第14页
+  H2_R_R1_S05:
+    shelf_id: H2
+    side: REAR
+    row: 1
+    slot_order: 5
+    expected_sku: SKU_094
+    candidate_group: H2_REAR_R1
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第14页
+  H2_R_R2_S01:
+    shelf_id: H2
+    side: REAR
+    row: 2
+    slot_order: 1
+    expected_sku: SKU_095
+    candidate_group: H2_REAR_R2
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第14页
+  H2_R_R2_S02:
+    shelf_id: H2
+    side: REAR
+    row: 2
+    slot_order: 2
+    expected_sku: SKU_096
+    candidate_group: H2_REAR_R2
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第14页
+  H2_R_R2_S03:
+    shelf_id: H2
+    side: REAR
+    row: 2
+    slot_order: 3
+    expected_sku: SKU_097
+    candidate_group: H2_REAR_R2
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第14页
+  H2_R_R2_S04:
+    shelf_id: H2
+    side: REAR
+    row: 2
+    slot_order: 4
+    expected_sku: SKU_098
+    candidate_group: H2_REAR_R2
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第14页
+  H2_R_R2_S05:
+    shelf_id: H2
+    side: REAR
+    row: 2
+    slot_order: 5
+    expected_sku: SKU_094
+    candidate_group: H2_REAR_R2
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第14页
+  H2_R_R3_S01:
+    shelf_id: H2
+    side: REAR
+    row: 3
+    slot_order: 1
+    expected_sku: SKU_099
+    candidate_group: H2_REAR_R3
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第14–15页
+  H2_R_R3_S02:
+    shelf_id: H2
+    side: REAR
+    row: 3
+    slot_order: 2
+    expected_sku: SKU_100
+    candidate_group: H2_REAR_R3
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第14–15页
+  H2_R_R3_S03:
+    shelf_id: H2
+    side: REAR
+    row: 3
+    slot_order: 3
+    expected_sku: SKU_101
+    candidate_group: H2_REAR_R3
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第14–15页
+  H2_R_R3_S04:
+    shelf_id: H2
+    side: REAR
+    row: 3
+    slot_order: 4
+    expected_sku: SKU_102
+    candidate_group: H2_REAR_R3
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第14–15页
+  H2_R_R3_S05:
+    shelf_id: H2
+    side: REAR
+    row: 3
+    slot_order: 5
+    expected_sku: SKU_103
+    candidate_group: H2_REAR_R3
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第14–15页
+  H2_R_R3_S06:
+    shelf_id: H2
+    side: REAR
+    row: 3
+    slot_order: 6
+    expected_sku: SKU_104
+    candidate_group: H2_REAR_R3
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第14–15页
+  H2_R_R4_S01:
+    shelf_id: H2
+    side: REAR
+    row: 4
+    slot_order: 1
+    expected_sku: SKU_105
+    candidate_group: H2_REAR_R4
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第16页
+  H2_R_R4_S02:
+    shelf_id: H2
+    side: REAR
+    row: 4
+    slot_order: 2
+    expected_sku: SKU_106
+    candidate_group: H2_REAR_R4
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第16页
+  H2_R_R4_S03:
+    shelf_id: H2
+    side: REAR
+    row: 4
+    slot_order: 3
+    expected_sku: SKU_107
+    candidate_group: H2_REAR_R4
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_RIGHT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第16页
+  H2_R_R5_S01:
+    shelf_id: H2
+    side: REAR
+    row: 5
+    slot_order: 1
+    expected_sku: SKU_104
+    candidate_group: H2_REAR_R5
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_LEFT
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第16页
+  H2_R_R5_S02:
+    shelf_id: H2
+    side: REAR
+    row: 5
+    slot_order: 2
+    expected_sku: SKU_107
+    candidate_group: H2_REAR_R5
+    scan_station_id: H2_REAR_SCAN
+    operate_station_id: H2_REAR_OPERATE_CENTER
+    camera_id: null
+    image_roi:
+      x1: null
+      y1: null
+      x2: null
+      y2: null
+    shelf_bounds_m:
+      x_min: null
+      x_max: null
+      z_min: null
+      z_max: null
+    front_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    rear_depth_profile_m:
+      min: null
+      mean: null
+      max: null
+    front_occupancy_threshold: null
+    lift_position: null
+    target_place_pose:
+      x: null
+      y: null
+      z: null
+      roll: null
+      pitch: null
+      yaw: null
+    grasp_profile: null
+    calibration_status: pending
+    source_page: 第16页

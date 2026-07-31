@@ -1,0 +1,2268 @@
+metadata:
+  version: v0.1
+  source: 商超场景-“零售服务岗”摆放标准图
+  status: 按标准图录入，待比赛现场复核
+  notes: SKU保存商品身份和DINOv2特征；相机深度不保存于SKU本体。
+skus:
+  SKU_001:
+    name: NFC桔汁
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_001/
+    dinov2_feature_file: dinov2_features/SKU_001.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R1_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_002:
+    name: 蒙牛纯牛奶
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_002/
+    dinov2_feature_file: dinov2_features/SKU_002.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R1_S02
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_003:
+    name: 纯甄酸奶
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_003/
+    dinov2_feature_file: dinov2_features/SKU_003.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R1_S03
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_004:
+    name: 百草味海苔肉松蛋卷
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_004/
+    dinov2_feature_file: dinov2_features/SKU_004.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R1_S04
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_005:
+    name: 三只松鼠每日坚果
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_005/
+    dinov2_feature_file: dinov2_features/SKU_005.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R1_S05
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_006:
+    name: 费列罗巧克力
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_006/
+    dinov2_feature_file: dinov2_features/SKU_006.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R1_S06
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_007:
+    name: 双汇王中王火腿肠
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_007/
+    dinov2_feature_file: dinov2_features/SKU_007.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R1_S07
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_008:
+    name: 妙芙香芋牛奶味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_008/
+    dinov2_feature_file: dinov2_features/SKU_008.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R2_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_009:
+    name: 妙芙绵醇奶油味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_009/
+    dinov2_feature_file: dinov2_features/SKU_009.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R2_S02
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_010:
+    name: 妙芙巧克力味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_010/
+    dinov2_feature_file: dinov2_features/SKU_010.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R2_S03
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_011:
+    name: 薯愿非油炸清新香茄味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_011/
+    dinov2_feature_file: dinov2_features/SKU_011.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R2_S04
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_012:
+    name: 薯愿非油炸韩国泡菜味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_012/
+    dinov2_feature_file: dinov2_features/SKU_012.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R2_S05
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_013:
+    name: 薯愿非油炸香烤原味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_013/
+    dinov2_feature_file: dinov2_features/SKU_013.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R2_S06
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_014:
+    name: 品客薯片烧烤牛排味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_014/
+    dinov2_feature_file: dinov2_features/SKU_014.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R2_S07
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_015:
+    name: 品客原味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_015/
+    dinov2_feature_file: dinov2_features/SKU_015.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R2_S08
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_016:
+    name: 品客酸乳酪洋葱味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_016/
+    dinov2_feature_file: dinov2_features/SKU_016.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R2_S09
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_017:
+    name: 奥利奥香甜不腻
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_017/
+    dinov2_feature_file: dinov2_features/SKU_017.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R2_S10
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_018:
+    name: 奥利奥冰激凌抹茶味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_018/
+    dinov2_feature_file: dinov2_features/SKU_018.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R2_S11
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_019:
+    name: 奥利奥浓醇巧克力味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_019/
+    dinov2_feature_file: dinov2_features/SKU_019.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R2_S12
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_020:
+    name: 奥利奥白桃乌龙味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_020/
+    dinov2_feature_file: dinov2_features/SKU_020.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R2_S13
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_021:
+    name: Lay’s 乐事薯片墨西哥鸡汁番茄味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_021/
+    dinov2_feature_file: dinov2_features/SKU_021.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R3_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_022:
+    name: Lay’s 乐事薯片经典原味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_022/
+    dinov2_feature_file: dinov2_features/SKU_022.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R3_S02
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_023:
+    name: Lay’s 乐事薯片黄瓜味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_023/
+    dinov2_feature_file: dinov2_features/SKU_023.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R3_S03
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_024:
+    name: Lay’s 乐事薯片意大利香浓红烩味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_024/
+    dinov2_feature_file: dinov2_features/SKU_024.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R3_S04
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_025:
+    name: Lay’s 乐事薯片青柠味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_025/
+    dinov2_feature_file: dinov2_features/SKU_025.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R3_S05
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_026:
+    name: 呀！土豆番茄酱味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_026/
+    dinov2_feature_file: dinov2_features/SKU_026.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R3_S06
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_027:
+    name: 好友趣韩国泡菜味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_027/
+    dinov2_feature_file: dinov2_features/SKU_027.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R3_S07
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_028:
+    name: 卫龙辣条
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_028/
+    dinov2_feature_file: dinov2_features/SKU_028.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R4_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_029:
+    name: 百醇草莓香草味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_029/
+    dinov2_feature_file: dinov2_features/SKU_029.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R4_S02
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_030:
+    name: 百醇巧克力味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_030/
+    dinov2_feature_file: dinov2_features/SKU_030.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R4_S03
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_031:
+    name: 上好佳鲜虾条
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_031/
+    dinov2_feature_file: dinov2_features/SKU_031.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R4_S04
+    - H1_F_R5_S04
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_032:
+    name: 浪味仙
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_032/
+    dinov2_feature_file: dinov2_features/SKU_032.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R4_S05
+    - H1_F_R5_S05
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_033:
+    name: 好丽友·派
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_033/
+    dinov2_feature_file: dinov2_features/SKU_033.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R5_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_034:
+    name: 吐司方方原味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_034/
+    dinov2_feature_file: dinov2_features/SKU_034.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R5_S02
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_035:
+    name: 好友趣蜂蜜黄油味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_035/
+    dinov2_feature_file: dinov2_features/SKU_035.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_F_R5_S03
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_036:
+    name: 可孚棉签
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_036/
+    dinov2_feature_file: dinov2_features/SKU_036.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R1_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_037:
+    name: 小鹿妈妈牙线
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_037/
+    dinov2_feature_file: dinov2_features/SKU_037.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R1_S02
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_038:
+    name: 得宝纸巾
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_038/
+    dinov2_feature_file: dinov2_features/SKU_038.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R1_S03
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_039:
+    name: 草原红太阳烧烤料原味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_039/
+    dinov2_feature_file: dinov2_features/SKU_039.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R1_S04
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_040:
+    name: 草原红太阳烧烤料香辣味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_040/
+    dinov2_feature_file: dinov2_features/SKU_040.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R1_S05
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_041:
+    name: 草原红太阳烧烤酱香辣
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_041/
+    dinov2_feature_file: dinov2_features/SKU_041.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R1_S06
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_042:
+    name: 草原红太阳烧烤酱原味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_042/
+    dinov2_feature_file: dinov2_features/SKU_042.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R1_S07
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_043:
+    name: 海氏海诺创口贴
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_043/
+    dinov2_feature_file: dinov2_features/SKU_043.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R2_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_044:
+    name: 德佑湿巾
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_044/
+    dinov2_feature_file: dinov2_features/SKU_044.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R2_S02
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_045:
+    name: 心相印纸巾
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_045/
+    dinov2_feature_file: dinov2_features/SKU_045.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R2_S03
+    - H1_R_R3_S02
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_046:
+    name: 合味道海鲜味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_046/
+    dinov2_feature_file: dinov2_features/SKU_046.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R2_S04
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_047:
+    name: 合味道五香牛肉味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_047/
+    dinov2_feature_file: dinov2_features/SKU_047.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R2_S05
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_048:
+    name: 农心碗面
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_048/
+    dinov2_feature_file: dinov2_features/SKU_048.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R2_S06
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_049:
+    name: 健食力低脂香肠
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_049/
+    dinov2_feature_file: dinov2_features/SKU_049.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R2_S07
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_050:
+    name: 妙洁海绵百洁布
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_050/
+    dinov2_feature_file: dinov2_features/SKU_050.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R3_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_051:
+    name: 康师傅香辣牛肉面
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_051/
+    dinov2_feature_file: dinov2_features/SKU_051.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R3_S03
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_052:
+    name: 康师傅鲜虾鱼板面
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_052/
+    dinov2_feature_file: dinov2_features/SKU_052.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R3_S04
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_053:
+    name: 康师傅老坛酸菜牛肉面
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_053/
+    dinov2_feature_file: dinov2_features/SKU_053.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R3_S05
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_054:
+    name: 好人家火锅底料
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_054/
+    dinov2_feature_file: dinov2_features/SKU_054.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R3_S06
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_055:
+    name: 纯棉酒店大毛巾
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_055/
+    dinov2_feature_file: dinov2_features/SKU_055.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R4_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_056:
+    name: 京东京造毛巾
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_056/
+    dinov2_feature_file: dinov2_features/SKU_056.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R4_S02
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_057:
+    name: 三色藜麦
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_057/
+    dinov2_feature_file: dinov2_features/SKU_057.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R4_S03
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_058:
+    name: 慢碳十色糙米
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_058/
+    dinov2_feature_file: dinov2_features/SKU_058.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R4_S04
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_059:
+    name: 高纤七色糙米
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_059/
+    dinov2_feature_file: dinov2_features/SKU_059.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R4_S05
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_060:
+    name: 山西黄小米
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_060/
+    dinov2_feature_file: dinov2_features/SKU_060.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R4_S06
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_061:
+    name: 界面医疗医用外科口罩
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_061/
+    dinov2_feature_file: dinov2_features/SKU_061.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R5_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_062:
+    name: 中盐精制盐
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_062/
+    dinov2_feature_file: dinov2_features/SKU_062.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R5_S02
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_063:
+    name: 小苏打
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_063/
+    dinov2_feature_file: dinov2_features/SKU_063.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R5_S03
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_064:
+    name: 镇江香醋
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_064/
+    dinov2_feature_file: dinov2_features/SKU_064.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R5_S04
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_065:
+    name: 蒸鱼豉油
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_065/
+    dinov2_feature_file: dinov2_features/SKU_065.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R5_S05
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_066:
+    name: 薄盐生抽
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_066/
+    dinov2_feature_file: dinov2_features/SKU_066.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H1_R_R5_S06
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_067:
+    name: 可口可乐罐装
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_067/
+    dinov2_feature_file: dinov2_features/SKU_067.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R1_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_068:
+    name: 雪碧罐装
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_068/
+    dinov2_feature_file: dinov2_features/SKU_068.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R1_S02
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_069:
+    name: 芬达罐装
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_069/
+    dinov2_feature_file: dinov2_features/SKU_069.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R1_S03
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_070:
+    name: 百事可乐瓶装
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_070/
+    dinov2_feature_file: dinov2_features/SKU_070.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R1_S04
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_071:
+    name: 7喜瓶装
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_071/
+    dinov2_feature_file: dinov2_features/SKU_071.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R1_S05
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_072:
+    name: 水溶C100瓶装
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_072/
+    dinov2_feature_file: dinov2_features/SKU_072.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R1_S06
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_073:
+    name: 小青柠汁饮料
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_073/
+    dinov2_feature_file: dinov2_features/SKU_073.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R2_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_074:
+    name: 美年达瓶装
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_074/
+    dinov2_feature_file: dinov2_features/SKU_074.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R2_S02
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_075:
+    name: 名仁苏打水饮料
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_075/
+    dinov2_feature_file: dinov2_features/SKU_075.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R2_S03
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_076:
+    name: 东方树叶茉莉花茶
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_076/
+    dinov2_feature_file: dinov2_features/SKU_076.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R2_S04
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_077:
+    name: 绿豆冰沙
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_077/
+    dinov2_feature_file: dinov2_features/SKU_077.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R2_S05
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_078:
+    name: 外星人电解质水椰子口味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_078/
+    dinov2_feature_file: dinov2_features/SKU_078.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R3_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_079:
+    name: 外星人电解质水青柠口味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_079/
+    dinov2_feature_file: dinov2_features/SKU_079.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R3_S02
+    - H2_F_R4_S06
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_080:
+    name: 外星人电解质水白桃口味0糖
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_080/
+    dinov2_feature_file: dinov2_features/SKU_080.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R3_S03
+    - H2_F_R5_S05
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_081:
+    name: 外星人电解质水西柚口味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_081/
+    dinov2_feature_file: dinov2_features/SKU_081.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R3_S04
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_082:
+    name: 尖叫
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_082/
+    dinov2_feature_file: dinov2_features/SKU_082.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R3_S05
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_083:
+    name: 百岁山矿泉水
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_083/
+    dinov2_feature_file: dinov2_features/SKU_083.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R3_S06
+    - H2_F_R4_S08
+    - H2_F_R5_S07
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_084:
+    name: 脉动观梅止渴饮
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_084/
+    dinov2_feature_file: dinov2_features/SKU_084.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R4_S01
+    - H2_F_R5_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_085:
+    name: 脉动芒果口味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_085/
+    dinov2_feature_file: dinov2_features/SKU_085.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R4_S02
+    - H2_F_R5_S02
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_086:
+    name: 脉动菠萝口味
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_086/
+    dinov2_feature_file: dinov2_features/SKU_086.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R4_S03
+    - H2_F_R5_S03
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_087:
+    name: 脉动猫薄荷瓶
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_087/
+    dinov2_feature_file: dinov2_features/SKU_087.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R4_S04
+    - H2_F_R5_S04
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_088:
+    name: 外星人电解质水青柠口味0糖
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_088/
+    dinov2_feature_file: dinov2_features/SKU_088.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R4_S05
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_089:
+    name: 宝矿力水特
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_089/
+    dinov2_feature_file: dinov2_features/SKU_089.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_F_R4_S07
+    - H2_F_R5_S06
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_090:
+    name: 舒肤佳香皂纯白清香型
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_090/
+    dinov2_feature_file: dinov2_features/SKU_090.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_R_R1_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_091:
+    name: 舒肤佳香皂芦荟呵护香型
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_091/
+    dinov2_feature_file: dinov2_features/SKU_091.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_R_R1_S02
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_092:
+    name: 舒肤佳香皂柠檬清新香型
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_092/
+    dinov2_feature_file: dinov2_features/SKU_092.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_R_R1_S03
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_093:
+    name: 汰渍肥皂
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_093/
+    dinov2_feature_file: dinov2_features/SKU_093.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_R_R1_S04
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_094:
+    name: 杯子
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_094/
+    dinov2_feature_file: dinov2_features/SKU_094.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_R_R1_S05
+    - H2_R_R2_S05
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_095:
+    name: 舒克牙膏竹炭薄荷
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_095/
+    dinov2_feature_file: dinov2_features/SKU_095.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_R_R2_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_096:
+    name: 舒克牙膏柠檬百香果
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_096/
+    dinov2_feature_file: dinov2_features/SKU_096.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_R_R2_S02
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_097:
+    name: 舒克牙膏海盐薄荷
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_097/
+    dinov2_feature_file: dinov2_features/SKU_097.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_R_R2_S03
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_098:
+    name: 冷酸灵云感觉牙刷
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_098/
+    dinov2_feature_file: dinov2_features/SKU_098.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_R_R2_S04
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_099:
+    name: Dove 沐浴泡泡樱花甜香
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_099/
+    dinov2_feature_file: dinov2_features/SKU_099.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_R_R3_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_100:
+    name: Dove 沐浴泡泡白桃果香
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_100/
+    dinov2_feature_file: dinov2_features/SKU_100.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_R_R3_S02
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_101:
+    name: Dove 沐浴泡泡清甜奶香
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_101/
+    dinov2_feature_file: dinov2_features/SKU_101.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_R_R3_S03
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_102:
+    name: 威露士
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_102/
+    dinov2_feature_file: dinov2_features/SKU_102.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_R_R3_S04
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_103:
+    name: Dove 沐浴乳
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_103/
+    dinov2_feature_file: dinov2_features/SKU_103.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_R_R3_S05
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_104:
+    name: 拖鞋
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_104/
+    dinov2_feature_file: dinov2_features/SKU_104.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_R_R3_S06
+    - H2_R_R5_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_105:
+    name: Dove 沐浴泡泡樱花甜香袋装
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_105/
+    dinov2_feature_file: dinov2_features/SKU_105.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_R_R4_S01
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_106:
+    name: 半亩花田洗发水
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_106/
+    dinov2_feature_file: dinov2_features/SKU_106.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_R_R4_S02
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review
+  SKU_107:
+    name: 心相印厨房纸巾
+    aliases: []
+    brand: null
+    spec_flavor: null
+    package_type: null
+    reference_images_dir: reference_images/SKU_107/
+    dinov2_feature_file: dinov2_features/SKU_107.npy
+    dinov2_similarity_threshold: null
+    dinov2_top1_top2_margin: null
+    default_slots:
+    - H2_R_R4_S03
+    - H2_R_R5_S02
+    physical_mm:
+      width: null
+      height: null
+      depth: null
+    grasp:
+      profile: null
+      preferred_hand: null
+      pressure_profile: null
+    review_status: pending_onsite_review

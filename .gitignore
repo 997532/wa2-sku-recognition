@@ -1,0 +1,42 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Generated indexes, features, validation data and results
+dinov2_index/
+dinov2_features/
+validation_images/
+unknown_images/
+outputs/
+calibration.json
+result.json
+*_annotated.jpg
+*_annotated.png
+*_detections.json
+reference_images/mapping.json
+
+# Local runtimes and model weights (never commit)
+vendor/
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Original source documents and install archives
+*.doc
+*.docx
+*.pdf
+*.xlsx
+*.tar
+*.tar.gz
+*.zip
+*.deb
+
+.DS_Store
+Thumbs.db

@@ -1,0 +1,484 @@
+metadata:
+  version: v0.1
+  notes: 地图坐标、相机、升降位置和目标距离需通过WA2现场示教填写。
+stations:
+  START_ZONE:
+    type: START
+    related_target: 比赛起点
+    purpose: 机器人出发与任务初始化
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: WA2全局导航
+    calibration_status: pending
+  DELIVERY_RECEIPT_SCAN:
+    type: SCAN
+    related_target: 交付台
+    purpose: 读取购物小票/外卖清单
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: 头部或上部RGB相机
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: 0.0
+    target_yaw_error_deg: 0.0
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  DELIVERY_PLACE:
+    type: OPERATE
+    related_target: 交付台
+    purpose: 放置商品并复核
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: 上部RGB-D相机
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  REPLENISH_SCAN:
+    type: SCAN
+    related_target: 补货箱
+    purpose: 识别补货箱内目标SKU
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: 上部或下部RGB-D相机
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: 0.0
+    target_yaw_error_deg: 0.0
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  REPLENISH_PICK:
+    type: OPERATE
+    related_target: 补货箱
+    purpose: 机械臂抓取补货商品
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: 上部或下部RGB-D相机
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  JUDGE_ZONE_1:
+    type: JUDGE
+    related_target: 任务一判定区
+    purpose: 完成商品拣选后等待裁判
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: WA2全局导航
+    calibration_status: pending
+  JUDGE_ZONE_2:
+    type: JUDGE
+    related_target: 任务二判定区
+    purpose: 完成货架补货后等待裁判
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: WA2全局导航
+    calibration_status: pending
+  FINISH_ZONE:
+    type: FINISH
+    related_target: 终点/任务三判定区
+    purpose: 完成巡查归位并结束比赛
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: WA2全局导航
+    calibration_status: pending
+  H1_FRONT_APPROACH:
+    type: APPROACH
+    related_target: H1-FRONT
+    purpose: 全局导航到货架附近
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H1_FRONT_SCAN:
+    type: SCAN
+    related_target: H1-FRONT
+    purpose: 整面货架扫描、槽位检查与DINO匹配
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: 上部或下部RGB-D相机
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: 0.0
+    target_yaw_error_deg: 0.0
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H1_FRONT_OPERATE_LEFT:
+    type: OPERATE
+    related_target: H1-FRONT-左区
+    purpose: 左侧槽位抓取/放置
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H1_FRONT_OPERATE_CENTER:
+    type: OPERATE
+    related_target: H1-FRONT-中区
+    purpose: 中部槽位抓取/放置
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H1_FRONT_OPERATE_RIGHT:
+    type: OPERATE
+    related_target: H1-FRONT-右区
+    purpose: 右侧槽位抓取/放置
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H1_FRONT_RETREAT:
+    type: RETREAT
+    related_target: H1-FRONT
+    purpose: 机械臂收回后安全撤离
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H1_REAR_APPROACH:
+    type: APPROACH
+    related_target: H1-REAR
+    purpose: 全局导航到货架附近
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H1_REAR_SCAN:
+    type: SCAN
+    related_target: H1-REAR
+    purpose: 整面货架扫描、槽位检查与DINO匹配
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: 上部或下部RGB-D相机
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: 0.0
+    target_yaw_error_deg: 0.0
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H1_REAR_OPERATE_LEFT:
+    type: OPERATE
+    related_target: H1-REAR-左区
+    purpose: 左侧槽位抓取/放置
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H1_REAR_OPERATE_CENTER:
+    type: OPERATE
+    related_target: H1-REAR-中区
+    purpose: 中部槽位抓取/放置
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H1_REAR_OPERATE_RIGHT:
+    type: OPERATE
+    related_target: H1-REAR-右区
+    purpose: 右侧槽位抓取/放置
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H1_REAR_RETREAT:
+    type: RETREAT
+    related_target: H1-REAR
+    purpose: 机械臂收回后安全撤离
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H2_FRONT_APPROACH:
+    type: APPROACH
+    related_target: H2-FRONT
+    purpose: 全局导航到货架附近
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H2_FRONT_SCAN:
+    type: SCAN
+    related_target: H2-FRONT
+    purpose: 整面货架扫描、槽位检查与DINO匹配
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: 上部或下部RGB-D相机
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: 0.0
+    target_yaw_error_deg: 0.0
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H2_FRONT_OPERATE_LEFT:
+    type: OPERATE
+    related_target: H2-FRONT-左区
+    purpose: 左侧槽位抓取/放置
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H2_FRONT_OPERATE_CENTER:
+    type: OPERATE
+    related_target: H2-FRONT-中区
+    purpose: 中部槽位抓取/放置
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H2_FRONT_OPERATE_RIGHT:
+    type: OPERATE
+    related_target: H2-FRONT-右区
+    purpose: 右侧槽位抓取/放置
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H2_FRONT_RETREAT:
+    type: RETREAT
+    related_target: H2-FRONT
+    purpose: 机械臂收回后安全撤离
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H2_REAR_APPROACH:
+    type: APPROACH
+    related_target: H2-REAR
+    purpose: 全局导航到货架附近
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H2_REAR_SCAN:
+    type: SCAN
+    related_target: H2-REAR
+    purpose: 整面货架扫描、槽位检查与DINO匹配
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: 上部或下部RGB-D相机
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: 0.0
+    target_yaw_error_deg: 0.0
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H2_REAR_OPERATE_LEFT:
+    type: OPERATE
+    related_target: H2-REAR-左区
+    purpose: 左侧槽位抓取/放置
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H2_REAR_OPERATE_CENTER:
+    type: OPERATE
+    related_target: H2-REAR-中区
+    purpose: 中部槽位抓取/放置
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H2_REAR_OPERATE_RIGHT:
+    type: OPERATE
+    related_target: H2-REAR-右区
+    purpose: 右侧槽位抓取/放置
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
+  H2_REAR_RETREAT:
+    type: RETREAT
+    related_target: H2-REAR
+    purpose: 机械臂收回后安全撤离
+    map_pose:
+      x_m: null
+      y_m: null
+      yaw_rad: null
+    camera_id: null
+    lift_position: null
+    target_distance_m: null
+    target_lateral_offset_m: null
+    target_yaw_error_deg: null
+    local_alignment_method: 货架/台面几何检测 + PID
+    calibration_status: pending
